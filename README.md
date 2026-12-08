@@ -1,5 +1,7 @@
 # xor-crypt (x86-64 NASM)
 
+> **Guide & Preview:** [amarnl.github.io/guides/nasm-tools.html](https://amarnl.github.io/guides/nasm-tools.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 Tiny, dependency-free x86-64 NASM repeating-key XOR file encryptor/decryptor (`xorcrypt <in> <out> <key>`).
 
 ## Targets
